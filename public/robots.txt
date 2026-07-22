@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://autoridade-demo.vercel.app/sitemap.xml

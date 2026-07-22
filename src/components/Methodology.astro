@@ -1,0 +1,40 @@
+---
+import config from '../config';
+---
+
+<section id="metodologia" class="py-20 lg:py-28 bg-marinho">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <span class="text-dourado-fosco font-semibold text-sm uppercase tracking-[0.2em]">Nossa Metodologia</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-marfim mt-3 mb-4">
+        Como Trabalhamos
+      </h2>
+      <p class="text-cinza max-w-2xl mx-auto text-marfim/70">
+        Um processo estruturado em quatro etapas para garantir resultados consistentes e mensuráveis.
+      </p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      {config.methodology.map((step) => (
+        <div class="text-center">
+          <div class="w-14 h-14 rounded-full bg-dourado-fosco/20 flex items-center justify-center mx-auto mb-5">
+            <span class="text-dourado-fosco font-serif font-bold text-xl">{step.step}</span>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-marfim mb-2">{step.title}</h3>
+          {step.step < config.methodology.length && (
+            <div class="hidden lg:block absolute" />
+          )}
+        </div>
+      ))}
+    </div>
+    <!-- Connector line for desktop -->
+    <div class="hidden lg:grid grid-cols-4 gap-8 mt-2">
+      {config.methodology.map((step, i) => (
+        <div key={step.step} class="relative flex justify-center">
+          {i < config.methodology.length - 1 && (
+            <div class="absolute top-0 left-[60%] w-[80%] h-px bg-dourado-fosco/30" />
+          )}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

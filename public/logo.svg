@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <rect width="200" height="60" rx="8" fill="#132238"/>
+  <text x="24" y="38" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#A98A55">Mendoza</text>
+  <text x="128" y="38" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" fill="#FAF7F0">Consultoria</text>
+  <line x1="24" y1="44" x2="176" y2="44" stroke="#A98A55" stroke-width="0.8" opacity="0.5"/>
+</svg>

@@ -1,0 +1,41 @@
+---
+import config from '../config';
+---
+
+<section id="equipe" class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <span class="text-dourado-fosco font-semibold text-sm uppercase tracking-[0.2em]">Equipe</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-marinho mt-3 mb-4">
+        Profissionais que Fazem a Diferença
+      </h2>
+      <p class="text-cinza max-w-2xl mx-auto">
+        Conheça os sócios que lideram nossa equipe e conduzem cada projeto com excelência.
+      </p>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-8 lg:gap-12 max-w-3xl mx-auto">
+      {config.team.map((member) => (
+        <div class="text-center">
+          <div class="w-40 h-40 rounded-full bg-marinho/10 mx-auto mb-6 flex items-center justify-center overflow-hidden">
+            {member.photo.startsWith('/team/') ? (
+              <div class="w-full h-full bg-gradient-to-br from-marinho to-marinho/70 flex items-center justify-center">
+                <span class="text-marfim font-serif font-bold text-3xl">
+                  {member.name.split(' ').map((n) => n[0]).join('').slice(0, 2)}
+                </span>
+              </div>
+            ) : (
+              <img src={member.photo} alt={member.name} class="w-full h-full object-cover" />
+            )}
+          </div>
+          <h3 class="font-serif text-xl font-bold text-marinho mb-1">{member.name}</h3>
+          <p class="text-dourado-fosco font-semibold text-sm uppercase tracking-wider mb-3">{member.role}</p>
+          <ul class="text-cinza text-sm space-y-1">
+            {member.credentials.map((cred) => (
+              <li key={cred}>{cred}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

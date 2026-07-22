@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import config from '../config';
+---
+
+<Base>
+  <div class="pt-28 lg:pt-36 pb-20 lg:pb-28">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="text-dourado-fosco font-semibold text-sm uppercase tracking-[0.2em]">Privacidade</span>
+      <h1 class="font-serif text-3xl sm:text-4xl font-bold text-marinho mt-3 mb-8">Política de Privacidade</h1>
+
+      <div class="prose prose-sm sm:prose max-w-none text-cinza space-y-6">
+        <p>
+          A <strong>{config.firm.name}</strong> está comprometida com a proteção da sua privacidade. Esta política explica como coletamos, usamos e protegemos as informações pessoais que você nos fornece.
+        </p>
+
+        <h2 class="font-serif text-xl font-bold text-marinho mt-8 mb-3">1. Informações que Coletamos</h2>
+        <p>
+          Podemos coletar informações pessoais como nome, e-mail, telefone e empresa quando você preenche formulários em nosso site ou entra em contato conosco pelos canais de atendimento.
+        </p>
+
+        <h2 class="font-serif text-xl font-bold text-marinho mt-8 mb-3">2. Uso das Informações</h2>
+        <p>As informações coletadas são utilizadas para:</p>
+        <ul class="list-disc pl-6 space-y-1">
+          <li>Responder a suas solicitações e dúvidas;</li>
+          <li>Agendar consultas e reuniões;</li>
+          <li>Enviar comunicações institucionais e informativas, mediante seu consentimento;</li>
+          <li>Cumprir obrigações legais e regulatórias.</li>
+        </ul>
+
+        <h2 class="font-serif text-xl font-bold text-marinho mt-8 mb-3">3. Compartilhamento de Dados</h2>
+        <p>
+          Não compartilhamos suas informações pessoais com terceiros, exceto quando necessário para cumprir obrigações legais ou mediante sua autorização expressa.
+        </p>
+
+        <h2 class="font-serif text-xl font-bold text-marinho mt-8 mb-3">4. Segurança</h2>
+        <p>
+          Adotamos medidas técnicas e organizacionais adequadas para proteger suas informações pessoais contra acesso não autorizado, alteração, divulgação ou destruição.
+        </p>
+
+        <h2 class="font-serif text-xl font-bold text-marinho mt-8 mb-3">5. Seus Direitos</h2>
+        <p>
+          Você tem direito a acessar, corrigir ou solicitar a exclusão de seus dados pessoais a qualquer momento. Para exercer esses direitos, entre em contato conosco pelo e-mail {config.contact.email}.
+        </p>
+
+        <h2 class="font-serif text-xl font-bold text-marinho mt-8 mb-3">6. Alterações nesta Política</h2>
+        <p>
+          Esta política pode ser atualizada periodicamente. Recomendamos a revisão regular desta página para se manter informado sobre como protegemos suas informações.
+        </p>
+
+        <p class="text-sm text-cinza/70 mt-8">
+          <strong>Atualização:</strong> {new Date().toLocaleDateString('pt-BR')}
+        </p>
+      </div>
+    </div>
+  </div>
+</Base>

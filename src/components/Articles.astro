@@ -1,0 +1,25 @@
+---
+import config from '../config';
+import ArticlesList from './ArticlesList.astro';
+---
+
+{config.sections.showArticles && (
+  <section id="artigos" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="text-dourado-fosco font-semibold text-sm uppercase tracking-[0.2em]">Conteúdo</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-marinho mt-3 mb-4">
+          Artigos e Publicações
+        </h2>
+        <p class="text-cinza max-w-2xl mx-auto">
+          Compartilhamos conhecimento e análises sobre temas relevantes do direito e dos negócios.
+        </p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        {config.articles.map((article) => (
+          <ArticlesList article={article} />
+        ))}
+      </div>
+    </div>
+  </section>
+)}

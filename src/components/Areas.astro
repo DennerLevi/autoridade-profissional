@@ -1,0 +1,28 @@
+---
+import config from '../config';
+---
+
+<section id="areas" class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <span class="text-dourado-fosco font-semibold text-sm uppercase tracking-[0.2em]">Áreas de Atuação</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-marinho mt-3 mb-4">
+        Soluções Jurídicas e Empresariais
+      </h2>
+      <p class="text-cinza max-w-2xl mx-auto">
+        Atendemos seu negócio de forma integrada, combinando diferentes áreas do direito e da gestão empresarial.
+      </p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      {config.areas.map((area) => (
+        <article class="group bg-marfim rounded-lg p-6 lg:p-8 border border-marinho/5 hover:border-dourado-fosco/30 hover:shadow-lg transition-all">
+          <div class="text-3xl mb-4" aria-hidden="true">{area.icon}</div>
+          <h3 class="font-serif text-xl font-bold text-marinho mb-3 group-hover:text-dourado-fosco transition-colors">
+            {area.title}
+          </h3>
+          <p class="text-cinza text-sm leading-relaxed">{area.description}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
